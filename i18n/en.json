@@ -1,0 +1,15 @@
+[
+  "--install --add-users --sample-content` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site, or with `--runtime docker`, `podman` or `kubernetes` at the address the runtime gives it (the build says it).",
+  "\"` runs one of OpenProject's own rake tasks in its container,",
+  "` points the dashboard's OpenProject at the site as that account (a new API token in the plugin's settings, never shown).",
+  "` says what the site is and lists its accounts; `--run \"",
+  "` sets up webship-js with the OpenProject step pack; `--run` runs the suite.",
+  "`bash cmd-openproject-project.sh",
+  "`bash cmd-tools-openproject-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "and `--connect",
+  "OpenProject",
+  "OPENPROJECT",
+  "the publisher's image (17.9.8 by default, `--openproject-version`) on the project's own PostgreSQL, on DDEV at https://"
+]
