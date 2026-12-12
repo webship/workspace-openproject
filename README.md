@@ -216,6 +216,10 @@ pack's suite passed and left the site as it found it. On the DDEV site, the dash
 view, read them with each author's standing, and posted a comment, a worklog, a move and an assignee. The AI CLI worked
 a work package on a branch: one commit, with its notes on the Result tab.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 ISC (see `LICENSE`). OpenProject itself is GPL-3.0; the plugin runs the publisher's image and carries none of its code.
