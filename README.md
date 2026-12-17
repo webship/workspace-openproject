@@ -1,5 +1,9 @@
 # @webship.co/workspace-openproject
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-openproject) · [GitHub](https://github.com/webship/workspace-openproject) · [Issues](https://github.com/webship/workspace-openproject/issues) · [Releases](https://github.com/webship/workspace-openproject/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/openproject) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 OpenProject, the open-source project management software, for the [Webship Workspace](https://github.com/webship/workspace),
 a container-based workspace (DDEV by default). The plugin brings:
 
@@ -26,6 +30,8 @@ bash core/scripts/plugins.sh --activate openproject --with-needs
 bash core/scripts/plugins.sh --install openproject --with-needs
 bash core/scripts/plugins.sh --configure openproject
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require openproject --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 ## What it needs
 
@@ -219,6 +225,19 @@ a work package on a branch: one commit, with its notes on the Result tab.
 ## Sponsor
 
 Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of OpenProject (the build makes them with its own tools).
+
+| User | Role in OpenProject | What they can do |
+| --- | --- | --- |
+| `owner` | Project admin | Project settings, members, everything |
+| `member` | Member | Creates and edits work packages |
+| `reader` | Reader | Reads only |
+| `stranger` | (Non member) | Public projects only |
+
+Roles as OpenProject documents them: https://www.openproject.org/docs/system-admin-guide/users-permissions/roles-permissions/
 
 ## License
 
